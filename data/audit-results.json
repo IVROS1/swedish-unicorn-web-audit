@@ -1,0 +1,112 @@
+[
+  {
+    "company": "Klarna",
+    "domain": "klarna.com",
+    "score": 15,
+    "verdict": "So secure, even legitimate customers can't see it. Mission accomplished?",
+    "category": "Fintech",
+    "hq": "Stockholm, Sweden",
+    "strengths": ["Brand recognition", "Clean visual identity"],
+    "weaknesses": ["Heavy bot blocking prevents user access", "No visible value proposition", "Login-first UX locks out discovery"],
+    "audit_date": "2026-02-23"
+  },
+  {
+    "company": "Ericsson",
+    "domain": "ericsson.com",
+    "score": 15,
+    "verdict": "Blocks humans so effectively, even their customers need a security clearance to browse.",
+    "category": "Telecom / B2B Tech",
+    "hq": "Stockholm, Sweden",
+    "strengths": ["Comprehensive information architecture"],
+    "weaknesses": ["Aggressive bot detection blocks legitimate users", "B2B landing page confuses consumer vs enterprise audience", "No clear first CTA"],
+    "audit_date": "2026-02-23"
+  },
+  {
+    "company": "Bolt",
+    "domain": "bolt.eu",
+    "score": 42,
+    "verdict": "189 cookies and zero actual content. Even Cookie Monster would swipe left.",
+    "category": "Mobility / Ridesharing",
+    "hq": "Tallinn, Estonia (Swedish unicorn ecosystem)",
+    "strengths": ["Fast load time", "Clean visual hierarchy"],
+    "weaknesses": ["Excessive cookie consent", "Cookie banner dominates viewport", "Content below fold only"],
+    "audit_date": "2026-02-23"
+  },
+  {
+    "company": "Spotify",
+    "domain": "spotify.com",
+    "score": 45,
+    "verdict": "A lobotomized web player pretending to be a landing page. Not even a login button in sight.",
+    "category": "Music / Audio Streaming",
+    "hq": "Stockholm, Sweden",
+    "strengths": ["Strong visual brand", "Fast initial load"],
+    "weaknesses": ["Homepage is mini player, not acquisition page", "No discovery for non-users", "Missing clear value prop for new signups"],
+    "audit_date": "2026-02-23"
+  },
+  {
+    "company": "King",
+    "domain": "king.com",
+    "score": 40,
+    "verdict": "A billion downloads, but their homepage has less personality than a Windows 95 screensaver.",
+    "category": "Mobile Gaming",
+    "hq": "Stockholm, Sweden",
+    "strengths": ["Game portfolio visible"],
+    "weaknesses": ["No personality despite gaming brand", "Corporate feel vs playful audience expectation", "Poor mobile CTA hierarchy"],
+    "audit_date": "2026-02-23"
+  },
+  {
+    "company": "Truecaller",
+    "domain": "truecaller.com",
+    "score": 38,
+    "verdict": "Privacy-focused app demands sign-in before showing content. Chef's kiss of irony.",
+    "category": "Communication / Privacy",
+    "hq": "Stockholm, Sweden",
+    "strengths": ["Clear app-first positioning"],
+    "weaknesses": ["Gate content behind login = kills discovery", "Ironic for a privacy brand", "Weak web presence for massive user base"],
+    "audit_date": "2026-02-23"
+  },
+  {
+    "company": "Mojang",
+    "domain": "mojang.com",
+    "score": 44,
+    "verdict": "A $3 billion game hiding behind a navigation menu that thinks it's the main event.",
+    "category": "Gaming",
+    "hq": "Stockholm, Sweden",
+    "strengths": ["Brand equity is enormous", "Clean layout"],
+    "weaknesses": ["Navigation overshadows the product", "Minecraft deserves a hero moment that doesn't exist", "Missed opportunity for community engagement"],
+    "audit_date": "2026-02-23"
+  },
+  {
+    "company": "Kahoot",
+    "domain": "kahoot.com",
+    "score": 48,
+    "verdict": "More menus than a restaurant district. Finding the actual game is the hard part.",
+    "category": "EdTech / Gamification",
+    "hq": "Oslo, Norway (Nordic ecosystem)",
+    "strengths": ["Good color scheme", "Recognizable brand"],
+    "weaknesses": ["Navigation complexity obscures the core product", "Too many audience segments competing for attention", "CTA confusion: play vs create vs enterprise"],
+    "audit_date": "2026-02-23"
+  },
+  {
+    "company": "IKEA",
+    "domain": "ikea.com",
+    "score": 52,
+    "verdict": "IKEA's homepage is so focused on storytelling, I forgot they actually sell furniture.",
+    "category": "Retail / E-commerce",
+    "hq": "Delft, Netherlands (Swedish origin)",
+    "strengths": ["Strong visual storytelling", "Good localization"],
+    "weaknesses": ["Product discovery buried under inspiration content", "Search is not prominent", "Long scroll to actual commerce"],
+    "audit_date": "2026-02-23"
+  },
+  {
+    "company": "H&M",
+    "domain": "hm.com",
+    "score": 58,
+    "verdict": "Fast fashion website. Ironically slow. 4800px images sent to mobile browsers.",
+    "category": "Fashion / Retail",
+    "hq": "Stockholm, Sweden",
+    "strengths": ["Clear e-commerce structure", "Good product imagery", "Obvious CTAs"],
+    "weaknesses": ["Mobile performance poor (oversized images)", "Page weight heavy", "LCP issues on mobile"],
+    "audit_date": "2026-02-23"
+  }
+]
