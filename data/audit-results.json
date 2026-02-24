@@ -6,8 +6,15 @@
     "verdict": "So secure, even legitimate customers can't see it. Mission accomplished?",
     "category": "Fintech",
     "hq": "Stockholm, Sweden",
-    "strengths": ["Brand recognition", "Clean visual identity"],
-    "weaknesses": ["Heavy bot blocking prevents user access", "No visible value proposition", "Login-first UX locks out discovery"],
+    "strengths": [
+      "Brand recognition",
+      "Clean visual identity"
+    ],
+    "weaknesses": [
+      "Heavy bot blocking prevents user access",
+      "No visible value proposition",
+      "Login-first UX locks out discovery"
+    ],
     "audit_date": "2026-02-23"
   },
   {
@@ -17,8 +24,14 @@
     "verdict": "Blocks humans so effectively, even their customers need a security clearance to browse.",
     "category": "Telecom / B2B Tech",
     "hq": "Stockholm, Sweden",
-    "strengths": ["Comprehensive information architecture"],
-    "weaknesses": ["Aggressive bot detection blocks legitimate users", "B2B landing page confuses consumer vs enterprise audience", "No clear first CTA"],
+    "strengths": [
+      "Comprehensive information architecture"
+    ],
+    "weaknesses": [
+      "Aggressive bot detection blocks legitimate users",
+      "B2B landing page confuses consumer vs enterprise audience",
+      "No clear first CTA"
+    ],
     "audit_date": "2026-02-23"
   },
   {
@@ -28,8 +41,15 @@
     "verdict": "189 cookies and zero actual content. Even Cookie Monster would swipe left.",
     "category": "Mobility / Ridesharing",
     "hq": "Tallinn, Estonia (Swedish unicorn ecosystem)",
-    "strengths": ["Fast load time", "Clean visual hierarchy"],
-    "weaknesses": ["Excessive cookie consent", "Cookie banner dominates viewport", "Content below fold only"],
+    "strengths": [
+      "Fast load time",
+      "Clean visual hierarchy"
+    ],
+    "weaknesses": [
+      "Excessive cookie consent",
+      "Cookie banner dominates viewport",
+      "Content below fold only"
+    ],
     "audit_date": "2026-02-23"
   },
   {
@@ -39,8 +59,15 @@
     "verdict": "A lobotomized web player pretending to be a landing page. Not even a login button in sight.",
     "category": "Music / Audio Streaming",
     "hq": "Stockholm, Sweden",
-    "strengths": ["Strong visual brand", "Fast initial load"],
-    "weaknesses": ["Homepage is mini player, not acquisition page", "No discovery for non-users", "Missing clear value prop for new signups"],
+    "strengths": [
+      "Strong visual brand",
+      "Fast initial load"
+    ],
+    "weaknesses": [
+      "Homepage is mini player, not acquisition page",
+      "No discovery for non-users",
+      "Missing clear value prop for new signups"
+    ],
     "audit_date": "2026-02-23"
   },
   {
@@ -50,8 +77,14 @@
     "verdict": "A billion downloads, but their homepage has less personality than a Windows 95 screensaver.",
     "category": "Mobile Gaming",
     "hq": "Stockholm, Sweden",
-    "strengths": ["Game portfolio visible"],
-    "weaknesses": ["No personality despite gaming brand", "Corporate feel vs playful audience expectation", "Poor mobile CTA hierarchy"],
+    "strengths": [
+      "Game portfolio visible"
+    ],
+    "weaknesses": [
+      "No personality despite gaming brand",
+      "Corporate feel vs playful audience expectation",
+      "Poor mobile CTA hierarchy"
+    ],
     "audit_date": "2026-02-23"
   },
   {
@@ -61,8 +94,14 @@
     "verdict": "Privacy-focused app demands sign-in before showing content. Chef's kiss of irony.",
     "category": "Communication / Privacy",
     "hq": "Stockholm, Sweden",
-    "strengths": ["Clear app-first positioning"],
-    "weaknesses": ["Gate content behind login = kills discovery", "Ironic for a privacy brand", "Weak web presence for massive user base"],
+    "strengths": [
+      "Clear app-first positioning"
+    ],
+    "weaknesses": [
+      "Gate content behind login = kills discovery",
+      "Ironic for a privacy brand",
+      "Weak web presence for massive user base"
+    ],
     "audit_date": "2026-02-23"
   },
   {
@@ -72,8 +111,15 @@
     "verdict": "A $3 billion game hiding behind a navigation menu that thinks it's the main event.",
     "category": "Gaming",
     "hq": "Stockholm, Sweden",
-    "strengths": ["Brand equity is enormous", "Clean layout"],
-    "weaknesses": ["Navigation overshadows the product", "Minecraft deserves a hero moment that doesn't exist", "Missed opportunity for community engagement"],
+    "strengths": [
+      "Brand equity is enormous",
+      "Clean layout"
+    ],
+    "weaknesses": [
+      "Navigation overshadows the product",
+      "Minecraft deserves a hero moment that doesn't exist",
+      "Missed opportunity for community engagement"
+    ],
     "audit_date": "2026-02-23"
   },
   {
@@ -83,8 +129,15 @@
     "verdict": "More menus than a restaurant district. Finding the actual game is the hard part.",
     "category": "EdTech / Gamification",
     "hq": "Oslo, Norway (Nordic ecosystem)",
-    "strengths": ["Good color scheme", "Recognizable brand"],
-    "weaknesses": ["Navigation complexity obscures the core product", "Too many audience segments competing for attention", "CTA confusion: play vs create vs enterprise"],
+    "strengths": [
+      "Good color scheme",
+      "Recognizable brand"
+    ],
+    "weaknesses": [
+      "Navigation complexity obscures the core product",
+      "Too many audience segments competing for attention",
+      "CTA confusion: play vs create vs enterprise"
+    ],
     "audit_date": "2026-02-23"
   },
   {
@@ -94,8 +147,15 @@
     "verdict": "IKEA's homepage is so focused on storytelling, I forgot they actually sell furniture.",
     "category": "Retail / E-commerce",
     "hq": "Delft, Netherlands (Swedish origin)",
-    "strengths": ["Strong visual storytelling", "Good localization"],
-    "weaknesses": ["Product discovery buried under inspiration content", "Search is not prominent", "Long scroll to actual commerce"],
+    "strengths": [
+      "Strong visual storytelling",
+      "Good localization"
+    ],
+    "weaknesses": [
+      "Product discovery buried under inspiration content",
+      "Search is not prominent",
+      "Long scroll to actual commerce"
+    ],
     "audit_date": "2026-02-23"
   },
   {
@@ -105,8 +165,116 @@
     "verdict": "Fast fashion website. Ironically slow. 4800px images sent to mobile browsers.",
     "category": "Fashion / Retail",
     "hq": "Stockholm, Sweden",
-    "strengths": ["Clear e-commerce structure", "Good product imagery", "Obvious CTAs"],
-    "weaknesses": ["Mobile performance poor (oversized images)", "Page weight heavy", "LCP issues on mobile"],
+    "strengths": [
+      "Clear e-commerce structure",
+      "Good product imagery",
+      "Obvious CTAs"
+    ],
+    "weaknesses": [
+      "Mobile performance poor (oversized images)",
+      "Page weight heavy",
+      "LCP issues on mobile"
+    ],
     "audit_date": "2026-02-23"
+  },
+  {
+    "company": "Stripe",
+    "domain": "stripe.com",
+    "score": 72,
+    "verdict": "Enterprise-grade product buried under vague platitudes and a GDP ticker nobody asked for",
+    "category": "Fintech / Developer Tools",
+    "hq": "San Francisco, USA",
+    "strengths": [
+      "SEO: Title tag is solid and the domain authority probably does backflips for you. But that meta description is nowhere to be seen in the scraped content, and the h1 is buried as styled text instead of semantic HTML. For a company this technical, it's like watching a chef microwave instant ramen.",
+      "Design: Clean, professional, and so minimalist it's practically invisible. The infinite logo carousel screams 'look at our clients!' louder than a LinkedIn humble-brag. That animated GDP counter is giving off serious 'we hired an agency that won awards' energy, but users just want to know what you actually do.",
+      "Performance: You're loading an animated GDP counter, infinite logo carousels, and probably enough JavaScript to run a small country. The irony of a payment infrastructure company potentially slowing down their own homepage isn't lost on me. Image optimization looks decent, but I'd bet my lunch money the Time to Interactive is longer than this roast."
+    ],
+    "weaknesses": [
+      "Copy: Financial infrastructure to grow your revenue sounds like it was written by a committee that wanted to say everything while saying nothing. It's the linguistic equivalent of a firm handshake\u2014professional, forgettable, and weirdly formal. 'From your first transaction to your billionth' is nice, but buried under corporate speak that would make a McKinsey consultant proud.",
+      "UX: Two CTAs at the top (Start now AND Contact sales) create decision paralysis faster than a restaurant with a 47-page menu. The mega-menu structure is there but hidden behind 'Products' and 'Solutions' labels that could mean literally anything. Users have to scroll past corporate flex content before understanding what Stripe actually does.",
+      "Performance: You're loading an animated GDP counter, infinite logo carousels, and probably enough JavaScript to run a small country. The irony of a payment infrastructure company potentially slowing down their own homepage isn't lost on me. Image optimization looks decent, but I'd bet my lunch money the Time to Interactive is longer than this roast."
+    ],
+    "audit_date": "2026-02-24",
+    "note": "API-roast analysis"
+  },
+  {
+    "company": "Notion",
+    "domain": "notion.so",
+    "score": 62,
+    "verdict": "Notion's website is so feature-bloated, even their AI agents can't find the point.",
+    "category": "Productivity / SaaS",
+    "hq": "San Francisco, USA",
+    "strengths": [
+      "SEO: Title tag 'The AI workspace that works for you' is serviceable but generic in the sea of AI tools. You've got the basics down, but you're competing on the most saturated keywords imaginable without any differentiation. At least you're not calling yourself a 'revolutionary paradigm shift.'",
+      "Design: Clean, professional, and about as exciting as a beige turtleneck. The hero section drowns in corporate vanilla with zero visual hierarchy to guide my exhausted eyeballs. Everything screams 'we hired a safe designer' instead of 'we built something people actually want to use.'",
+      "Performance: Next.js image optimization is present, but that navigation loads more product links than a SaaS startup loads funding rounds. The hero section with auto-playing video and dozens of trust badges suggests a page weight that could sink a small boat. Loading speed matters when everyone else is one click away."
+    ],
+    "weaknesses": [
+      "UX: That navigation menu is a Russian nesting doll of doom with 30+ links crammed into dropdowns. I count NINE different AI-related products in the menu alone - even your own team probably can't explain the difference. Users came to understand what Notion does, not get a PhD in your product taxonomy.",
+      "Copy: 'One workspace. Zero busywork' is catchy until you read 'Now a team of 7 feels like 70' - which sounds like a productivity nightmare, not a dream. The copy oscillates between vague AI buzzwords and feature-list diarrhea without ever answering 'why should I care?' for someone who's never heard of you.",
+      "Performance: Next.js image optimization is present, but that navigation loads more product links than a SaaS startup loads funding rounds. The hero section with auto-playing video and dozens of trust badges suggests a page weight that could sink a small boat. Loading speed matters when everyone else is one click away."
+    ],
+    "audit_date": "2026-02-24",
+    "note": "API-roast analysis"
+  },
+  {
+    "company": "Airbnb",
+    "domain": "airbnb.com",
+    "score": 72,
+    "verdict": "A billion-dollar unicorn that somehow forgot how to introduce itself to first-time visitors.",
+    "category": "Travel / Marketplace",
+    "hq": "San Francisco, USA",
+    "strengths": [
+      "UX: The search interface works well if you already know what Airbnb is, but there's zero onboarding or value proposition for newcomers. You've got 'NEW' tags on Experiences and Services that scream 'we have no idea how to introduce new features.' Also, defaulting to 'Available in Asheville this weekend' is oddly specific and presumptuous.",
+      "Design: Clean, modern, and utterly sterile\u2014like an Apple Store designed by someone who's never felt human emotion. The homepage is just a glorified search bar floating in white space with random property cards. Where's the personality? The soul? The reason I should care?",
+      "SEO: The title tag is decent but generic. The page has virtually no body copy for search engines to understand context beyond property listings. You're coasting on brand recognition, but even Google wants to see some actual content explaining what you do."
+    ],
+    "weaknesses": [
+      "Copy: The page title does all the heavy lifting while the actual page says virtually nothing. 'Guest favorite' appears more times than actual descriptive copy. It's like watching someone point at things silently instead of having a conversation. Even the navigation just says 'NEW NEW' like a parrot with a head injury.",
+      "Performance: Loading a homepage that's essentially a search bar and some image cards shouldn't be this JavaScript-heavy. The scraped content shows multiple high-res images at 720px width when thumbnails would suffice. Classic case of engineering over-optimization creating actual under-optimization.",
+      "SEO: The title tag is decent but generic. The page has virtually no body copy for search engines to understand context beyond property listings. You're coasting on brand recognition, but even Google wants to see some actual content explaining what you do."
+    ],
+    "audit_date": "2026-02-24",
+    "note": "API-roast analysis"
+  },
+  {
+    "company": "Discord",
+    "domain": "discord.com",
+    "score": 62,
+    "verdict": "Discord's homepage is like their mascot: bloated, confusing, and trying way too hard.",
+    "category": "Community / Communication",
+    "hq": "San Francisco, USA",
+    "strengths": [
+      "Copy: \"Group Chat That's All Fun & Games\" is cute but tells me absolutely nothing about what Discord actually does. The scraped content shows navigation labels but zero hero copy or value propositions. Where's the compelling reason to stay?",
+      "SEO: The title tag is playful but sacrifices clarity for cuteness. Published time shows 2026 (time traveler much?), and there's zero visible meta description or structured content in the scrape. Google's crawler is more confused than a boomer in your app.",
+      "Performance: Loading four versions of your logo from a CDN is peak 'we have engineers but no one's in charge.' Multiple webp images in navigation menus means users are downloading your entire mascot collection just to see the homepage. That's not performance, that's bloatware."
+    ],
+    "weaknesses": [
+      "UX: The navigation has more nested levels than a Russian doll factory. Safety, Quests, Support, Blog, and Developers each spawn their own mini-websites in dropdowns. Users came for group chat, not a scavenger hunt through your corporate sitemap.",
+      "Design: Four different logo variations loading at once? Someone's having an identity crisis. The navigation is a chaotic mess of mega-menus with random mascot images thrown in like confetti at a corporate retreat nobody wanted to attend.",
+      "Performance: Loading four versions of your logo from a CDN is peak 'we have engineers but no one's in charge.' Multiple webp images in navigation menus means users are downloading your entire mascot collection just to see the homepage. That's not performance, that's bloatware."
+    ],
+    "audit_date": "2026-02-24",
+    "note": "API-roast analysis"
+  },
+  {
+    "company": "Figma",
+    "domain": "figma.com",
+    "score": 72,
+    "verdict": "Design tool flexing so many products in the nav that users need a map to find anything",
+    "category": "Design / Collaboration",
+    "hq": "San Francisco, USA",
+    "strengths": [
+      "SEO: Title is keyword-solid and the breadcrumb structure suggests proper H-tag hierarchy exists. But with this much content fragmentation across eight different products, you're competing against yourself for search rankings. Classic case of keyword cannibalization in the making.",
+      "Design: Clean, professional aesthetic that screams 'we design for designers.' But the homepage is playing hide-and-seek with actual visual hierarchy\u2014everything feels equally important, which means nothing is. The nav alone has more items than a CVS receipt.",
+      "Performance: Can't fully audit from scraped content, but that mega-nav suggests heavy JavaScript and the multiple product images hint at potential render-blocking resources. For a company that builds design tools, the irony of a bloated homepage would be chef's kiss level awkward."
+    ],
+    "weaknesses": [
+      "UX: Eight products, five solution categories, and a partridge in a pear tree\u2014all fighting for attention in the nav. Users visiting to 'design stuff' now need a PhD in Figma taxonomy. The cognitive load is higher than a designer's coffee intake during sprint week.",
+      "Copy: Descriptive but uninspiring. 'Translate designs into code' and 'Co-create presentations' are functional but read like instruction manual headers. Where's the magic? Where's the 'holy crap I need this' moment? You're selling collaboration superpowers, not accounting software.",
+      "Performance: Can't fully audit from scraped content, but that mega-nav suggests heavy JavaScript and the multiple product images hint at potential render-blocking resources. For a company that builds design tools, the irony of a bloated homepage would be chef's kiss level awkward."
+    ],
+    "audit_date": "2026-02-24",
+    "note": "API-roast analysis"
   }
 ]
