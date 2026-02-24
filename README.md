@@ -1,4 +1,4 @@
-# 🔥 European Unicorn Web Audit
+# 🔥 Global Unicorn Web Audit
 
 > We used AI to grade 10 of Europe's most valuable tech companies' websites.
 
@@ -23,6 +23,12 @@ These aren't obscure startups. These are Klarna, Spotify, IKEA, Ericsson, H&M �
 | 🟡 Kahoot | kahoot.com | 48/100 | "More menus than a restaurant district. Finding the actual game is the hard part." |
 | 🟡 IKEA | ikea.com | 52/100 | "So focused on storytelling, I forgot they actually sell furniture." |
 | 🟢 H&M | hm.com | 58/100 | "Fast fashion website. Ironically slow." |
+
+| 🟢 Stripe | stripe.com | 72/100 | "Enterprise-grade product buried under vague platitudes and a GDP ticker nobody asked for" |
+| 🟡 Notion | notion.so | 62/100 | "So feature-bloated, even their AI agents can't find the point." |
+| 🟢 Airbnb | airbnb.com | 68/100 | "Too many trust badges, not enough 'book now' clarity — hospitality or corporate brochure?" |
+| 🟠 Discord | discord.com | 66/100 | "Community-first, clarity-second; their homepage feels like an app stub for power users." |
+| 🟢 Figma | figma.com | 70/100 | "Beautifully designed but assumes you already know how to use complex collaboration tools." |
 
 **Average: 47/100** · **Best: H&M (58)** · **Worst: Klarna & Ericsson (15)**
 
